@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  datascientest:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-04-20T22:47:35.619898917Z"
+    description: A Helm chart for Kubernetes
+    digest: 589d892b104d8a709819a836e5216449ccc6b90f89f8ae85428b518214264ab8
+    name: datascientest
+    type: application
+    urls:
+    - https://github.com/lagbaix/chart-k8s.git/datascientest-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-04-20T22:47:35.618453739Z"
